@@ -1,0 +1,45 @@
+[
+  {
+    "eventId": "e1",
+    "patientId": "p1",
+    "type": "admission",
+    "timestamp": "2025-09-22T10:00:00.000Z",
+    "payload": { "location": "ED" }
+  },
+  {
+    "eventId": "e2",
+    "patientId": "p1",
+    "type": "vital_sign",
+    "timestamp": "2025-09-22T10:05:00.000Z",
+    "payload": { "name": "oxygen_saturation", "value": 86 }
+  },
+  {
+    "eventId": "e3",
+    "patientId": "p1",
+    "type": "lab_result",
+    "timestamp": "2025-09-22T10:10:00.000Z",
+    "payload": { "testName": "Troponin I", "value": 0.6 }
+  },
+  {
+    "eventId": "e4",
+    "patientId": "p1",
+    "type": "medication_order",
+    "timestamp": "2025-09-22T10:20:00.000Z",
+    "payload": { "medication": "Warfarin", "route": "PO" }
+  },
+  {
+    "eventId": "e5",
+    "patientId": "p1",
+    "type": "medication_order",
+    "timestamp": "2025-09-22T10:25:00.000Z",
+    "payload": { "medication": "Amiodarone", "route": "IV" }
+  },
+  {
+    "eventId": "e6",
+    "patientId": "p2",
+    "type": "lab_result",
+    "timestamp": "2025-09-22T10:30:00.000Z",
+    "payload": { "testName": "Potassium", "value": 2.6 }
+  }
+]
+
